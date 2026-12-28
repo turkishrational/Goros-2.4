@@ -1,5 +1,7 @@
 # GOROS 2.4 - 64-bit VGA Desktop
 
+<img width="1026" height="800" alt="Ekran görüntüsü 2026-12-28 230753" src="https://github.com/user-attachments/assets/9b11b468-bdf5-4cbb-bffb-f2a33f94b04c" />
+
 GOROS 2.4 is a freestanding kernel for x86_64 and a QEMU RAMFB-based graphical desktop environment. This release adds desktop selection/dragging, a File Explorer context menu, runtime resolution and DPI scaling, desktop wallpaper caching, and a boot sound embedded inside the ELF binary.
 
 ## Starting with Windows + QEMU
